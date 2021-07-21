@@ -1,0 +1,1 @@
+Dime.Linq is a utility library that contains a set of extensions for the `System.Linq` namespace.
