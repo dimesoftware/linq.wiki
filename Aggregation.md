@@ -1,5 +1,3 @@
-# Aggregation 
-
 ```csharp
  List<Customer> customers = new List<Customer>()
 {
