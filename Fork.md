@@ -1,3 +1,4 @@
+```csharp
 List<Customer> customers = new()
 {
   new Customer(1, "Amanda Hugankiss", "Moe's Tavern"),
@@ -9,3 +10,4 @@ List<Customer> customers = new()
 
 int successCount = success.Count(); // 2
 int failedCount = failed.Count() // 1;
+```
