@@ -2,7 +2,7 @@ Dime.Linq is a utility library that contains a set of extensions for the `System
 
 List of extensions grouped by functional area:
 
-- [Aggregation](../aggregation)
+- [Aggregation](aggregation)
 - [Any](../any)
 - [Distinct](../distinct)
 - [First](../first)
